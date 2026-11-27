@@ -2,6 +2,9 @@
 # Awesome-Geoguessr
 My index for all the Geoguessr alternatives made over the years. Feel feel to do a PR!
 
+# TuXun
+- [tuxun.fun](https://tuxun.fun/) Chinese GeoGuessr alternative, with China coverage
+
 # [yaffles](https://github.com/yaffles)
 - [GeoGuessr Challenge Links](https://geochallenges.me/) A hub for finding and playing GeoGuessr challenges on your favorite maps
 
