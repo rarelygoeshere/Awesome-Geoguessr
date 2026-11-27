@@ -1,6 +1,10 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 # Awesome-Geoguessr
 My index for all the Geoguessr alternatives made over the years. Feel feel to do a PR!
+
+# [Originle](https://originle.io/)
+- [Originle](https://originle.io/)/[Unofficial fan companion](https://originle.app/) Daily country-guessing game built around a real person: watch up to eight short video clues (language, food, customs, landscape, neighbours), each easier than the last, and name the country of their roots in three guesses. First-clip guesses are worth the most points. Free, in the browser.
+
 # [u/Conclusion-Mountain](https://www.reddit.com/user/Conclusion-Mountain/)
 - [GeoHunt](https://geohunt.vercel.app/)/[Github](https://github.com/vishdadhich092004/geohunt) Geoguessr alternative that provides a localized treasure-hunting experience within cities. Published on December 24, 2024
 
