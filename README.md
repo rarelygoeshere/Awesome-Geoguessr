@@ -56,3 +56,6 @@ My index for all the Geoguessr alternatives made over the years. Feel feel to do
 
 # [DailyGeo](https://dailygeo.today/play/country?utm_source=awesome_geoguessr&utm_medium=referral&utm_campaign=2026-10-alternatives-list)
 - [DailyGeo](https://dailygeo.today/play/country?utm_source=awesome_geoguessr&utm_medium=referral&utm_campaign=2026-10-alternatives-list) Free daily geography puzzle: identify a country from a street-view image, then use distance and terrain hints to narrow the answer. New country, city, and landmark puzzles each day; no signup required.
+
+# [Globillion](https://globillion.io/?utm_source=awesome_geoguessr&utm_medium=referral)
+- [Globillion](https://globillion.io/?utm_source=awesome_geoguessr&utm_medium=referral) Free daily geography quiz where rare answers score more: seven prompts like "Name a country" or "Name a river", 25 seconds each, 10 to 100 points by how few players gave your answer (France 10, Comoros 100). No signup. Published on December 15, 2026
