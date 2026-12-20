@@ -59,3 +59,6 @@ My index for all the Geoguessr alternatives made over the years. Feel feel to do
 
 # [Globillion](https://globillion.io/?utm_source=awesome_geoguessr&utm_medium=referral)
 - [Globillion](https://globillion.io/?utm_source=awesome_geoguessr&utm_medium=referral) Free daily geography quiz where rare answers score more: seven prompts like "Name a country" or "Name a river", 25 seconds each, 10 to 100 points by how few players gave your answer (France 10, Comoros 100). No signup. Published on December 15, 2026
+
+# [TimeHuntr](https://timehuntr.com)
+- [TimeHuntr](https://timehuntr.com) Free GeoGuessr-style spinoff where you guess the year instead of the place: real paintings, photographs, maps and documents from museum collections, with solo packs, a shared daily round, party rooms and 1v1 duels. Published on July 14, 2026
