@@ -62,3 +62,6 @@ My index for all the Geoguessr alternatives made over the years. Feel feel to do
 
 # [TimeHuntr](https://timehuntr.com)
 - [TimeHuntr](https://timehuntr.com) Free GeoGuessr-style spinoff where you guess the year instead of the place: real paintings, photographs, maps and documents from museum collections, with solo packs, a shared daily round, party rooms and 1v1 duels. Published on July 14, 2026
+
+# [WorldRewind](https://worldrewind.com/play)
+- [WorldRewind](https://worldrewind.com/play) Free daily history game: read a clue and old pictures, then pin where it happened on a globe with that year's borders. Published on December 21, 2026
