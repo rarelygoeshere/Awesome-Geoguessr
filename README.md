@@ -65,3 +65,7 @@ My index for all the Geoguessr alternatives made over the years. Feel feel to do
 
 # [WorldRewind](https://worldrewind.com/play)
 - [WorldRewind](https://worldrewind.com/play) Free daily history game: read a clue and old pictures, then pin where it happened on a globe with that year's borders. Published on December 21, 2026
+
+# [John Goo](https://walkandguess.com/)
+- [Walk and Guess](https://walkandguess.com/?utm_source=awesome_geoguessr) Free 3D street-view geography game across hundreds of historic world cities in 180+ countries (with new ones added regularly), featuring live local weather, collectible culture cards, celebratory gold-ring particles with traditional 3D outfit reveals, and 18 UI languages. No login required.
+- [Wherele](https://wherele.com/?utm_source=awesome_geoguessr) Free daily 5-stop World Tour geography game across 100+ world languages and regional accents (with 18 UI languages). Listen to short voice clips, follow scene clues, and pinpoint each city on the map. No login required.
